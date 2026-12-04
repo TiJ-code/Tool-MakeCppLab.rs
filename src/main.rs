@@ -20,8 +20,8 @@ fn main() {
         std::process::exit(1);
     }
 
-    let cpp = CPP_TEMPLATE;
-    let makefile = MAKEFILE_TEMPLATE;
+    let cpp = CPP_TEMPLATE.replace("{{NAME}}", name);
+    let makefile = MAKEFILE_TEMPLATE.replace("{{NAME}}", name);
 
     if let Err(error) = fs::write(format!("{name}/{name}.cpp"), cpp) {
         eprintln!("Failed to create C++ file: {error}");
