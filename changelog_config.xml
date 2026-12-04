@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config version="1">
+    <archive hierarchy="major"/>
+
+    <categories>
+        <category name="additions">added</category>
+        <category name="refactorings">refactored</category>
+        <category name="fixes">fixed</category>
+        <category name="removals">removed</category>
+    </categories>
+
+    <components>
+        <component id="cli" name="CLI"/>
+        <component id="generation" name="Project Generation"/>
+    </components>
+
+    <topics>
+        <topic name="default">
+            <component-ref ref="cli"/>
+            <component-ref ref="generation"/>
+        </topic>
+    </topics>
+
+    <breaking.changes>
+        <entry>major</entry>
+        <entry>minor</entry>
+        <entry>trivial</entry>
+    </breaking.changes>
+</config>
