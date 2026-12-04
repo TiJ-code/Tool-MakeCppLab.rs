@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy this file to a new *.xml file before editing it. -->
+<patch version="1">
+    <topic name="default">
+        <component ref="cli">
+            <category name="additions">
+                <entry>Describe the user-visible CLI change.</entry>
+            </category>
+            <category name="refactorings">
+                <entry>Describe an internal CLI restructuring, if applicable.</entry>
+            </category>
+            <category name="fixes">
+                <entry>Describe the CLI bug fix, if applicable.</entry>
+            </category>
+            <category name="removals">
+                <entry>Describe the removed CLI behavior, if applicable.</entry>
+            </category>
+        </component>
+        <component ref="generation">
+            <category name="additions">
+                <entry>Describe the user-visible project generation change.</entry>
+            </category>
+            <category name="refactorings">
+                <entry>Describe an internal project generation restructuring, if applicable.</entry>
+            </category>
+            <category name="fixes">
+                <entry>Describe the project generation bug fix, if applicable.</entry>
+            </category>
+            <category name="removals">
+                <entry>Describe the removed project generation behavior, if applicable.</entry>
+            </category>
+        </component>
+    </topic>
+</patch>
