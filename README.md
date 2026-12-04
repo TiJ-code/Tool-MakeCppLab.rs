@@ -56,3 +56,7 @@ The resulting executable can be found in:
 ```
 target/release/make-lab
 ```
+
+# License
+
+This project is licensed under the [Apache-2.0 License](LICENSE).
