@@ -33,6 +33,17 @@ hello-world/
 └── Makefile
 ```
 
+You can provide an XML configuration to choose template files and output paths:
+
+```
+./make-lab --config resources/config.xml hello-world
+```
+
+The configuration lists each template file and its output path. Paths to templates
+are relative to the XML file, and `{{NAME}}` is replaced with the project name in
+both template contents and output paths. The built-in C++ and Makefile templates
+are used when no configuration is provided.
+
 The generated `hello-world.cpp` contains a basic C++ program, while the `Makefile` can be used to build, run and clean the project.
 
 ```
