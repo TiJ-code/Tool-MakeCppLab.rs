@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<make-lab version="1">
+    <files>
+        <file>
+            <template>main.cpp</template>
+            <output>{{NAME}}.cpp</output>
+        </file>
+        <file>
+            <template>Makefile</template>
+            <output>Makefile</output>
+        </file>
+    </files>
+</make-lab>
