@@ -1,7 +1,62 @@
-use std::{env, fs};
+use serde::Deserialize;
+use std::{
+    env, fs,
+    path::Path,
+};
 
 const CPP_TEMPLATE: &str = include_str!("../resources/main.cpp");
 const MAKEFILE_TEMPLATE: &str = include_str!("../resources/Makefile");
+
+#[derive(Debug, Deserialize)]
+#[serde(rename = "make-lab")]
+struct Config {
+    #[serde(rename = "@version")]
+    version: u32,
+    files: Files,
+}
+
+#[derive(Debug, Deserialize)]
+struct Files {
+    #[serde(rename = "file")]
+    file: Vec<FileEntry>,
+}
+
+#[derive(Debug, Deserialize)]
+struct FileEntry {
+    template: String,
+    output: String,
+}
+
+struct Template {
+    contents: String,
+    output: String,
+}
+
+fn load_config(config_path: &Path) -> Result<Vec<Template>, Box<dyn std::error::Error>> {
+    let xml = fs::read_to_string(config_path)?;
+    let config: Config = quick_xml::de::from_str(&xml)?;
+
+    if config.version != 1 {
+        return Err(format!("Unsupported config version: {}", config.version).into());
+    }
+
+    let config_dir = config_path.parent().unwrap_or_else(|| Path::new("."));
+
+    config
+        .files
+        .file
+        .into_iter()
+        .map(|entry| {
+            let template_path = config_dir.join(entry.template);
+            let contents = fs::read_to_string(&template_path)?;
+
+            Ok(Template {
+                contents,
+                output: entry.output,
+            })
+        })
+        .collect()
+}
 
 fn main() {
     let args: Vec<String> = env::args().collect();
