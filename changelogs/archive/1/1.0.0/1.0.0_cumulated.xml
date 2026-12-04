@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<changelog>
+    <topic name="default">
+        <component ref="cli">
+            <category name="additions">
+                <entry>support for project-name arguments, argument-count validation, and usage messages for invalid input.</entry>
+            </category>
+        </component>
+        <component ref="generation">
+            <category name="additions">
+                <entry>creation of the requested project directory with an error message on failure.</entry>
+                <entry>creation of a project-named C++ source file and a Makefile from the bundled templates.</entry>
+                <entry>substitution of the requested project name into generated C++ and Makefile templates.</entry>
+            </category>
+        </component>
+    </topic>
+</changelog>
