@@ -4,8 +4,8 @@ use std::{
     path::{Component, Path, PathBuf},
 };
 
-const CPP_TEMPLATE: &str = include_str!("../resources/main.cpp");
-const MAKEFILE_TEMPLATE: &str = include_str!("../resources/Makefile");
+const CPP_TEMPLATE: &str = include_str!("../resources/main.cpp.template");
+const MAKEFILE_TEMPLATE: &str = include_str!("../resources/Makefile.template");
 
 #[derive(Debug, Deserialize)]
 #[serde(rename = "make-lab")]

@@ -30,5 +30,19 @@
                 <entry>Describe the removed project generation behavior, if applicable.</entry>
             </category>
         </component>
+        <component ref="release">
+            <category name="additions">
+                <entry>Describe a user-visible release workflow addition, if applicable.</entry>
+            </category>
+            <category name="refactorings">
+                <entry>Describe an internal release workflow restructuring, if applicable.</entry>
+            </category>
+            <category name="fixes">
+                <entry>Describe the release workflow bug fix, if applicable.</entry>
+            </category>
+            <category name="removals">
+                <entry>Describe removed release workflow behavior, if applicable.</entry>
+            </category>
+        </component>
     </topic>
 </patch>

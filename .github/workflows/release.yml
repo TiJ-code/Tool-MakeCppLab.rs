@@ -156,9 +156,8 @@ jobs:
         run: |
           VERSION=$(cargo metadata --no-deps --format-version 1 | jq -r '.packages[0].version')
           TAG="v$VERSION"
-          git tag "$TAG"
-          git push origin "$TAG"
           gh release create "$TAG" \
             --title "$TAG" \
+            --target "$(git rev-parse HEAD)" \
             --notes-file changelogs/CHANGELOG.md \
             "target/release/Tool-MakeCppLab_rs"

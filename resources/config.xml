@@ -2,11 +2,11 @@
 <make-lab version="1">
     <files>
         <file>
-            <template>main.cpp</template>
+            <template>main.cpp.template</template>
             <output>{{NAME}}.cpp</output>
         </file>
         <file>
-            <template>Makefile</template>
+            <template>Makefile.template</template>
             <output>Makefile</output>
         </file>
     </files>

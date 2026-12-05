@@ -12,6 +12,7 @@
     <components>
         <component id="cli" name="CLI"/>
         <component id="generation" name="Project Generation"/>
+        <component id="release" name="Release Workflow"/>
     </components>
 
     <topics>

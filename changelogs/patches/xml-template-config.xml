@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<patch version="1">
+    <topic name="default">
+        <component ref="cli">
+            <category name="additions">
+                <entry>support for selecting an XML template configuration with the --config option.</entry>
+            </category>
+        </component>
+        <component ref="generation">
+            <category name="additions">
+                <entry>generation of project files from user-provided templates listed in XML configuration, with project-name substitution and bundled templates as the default.</entry>
+            </category>
+            <category name="fixes">
+                <entry>preservation of the generated Makefile filename after renaming the bundled Makefile template.</entry>
+            </category>
+        </component>
+    </topic>
+</patch>
