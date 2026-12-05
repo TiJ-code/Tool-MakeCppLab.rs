@@ -1,9 +1,8 @@
 ## CLI
-- added support for project-name arguments, argument-count validation, and usage messages for invalid input.
+- added support for selecting an XML template configuration with the --config option.
 
 ## Project Generation
-- added creation of the requested project directory with an error message on failure.
-- added creation of a project-named C++ source file and a Makefile from the bundled templates.
-- added substitution of the requested project name into generated C++ and Makefile templates.
+- added generation of project files from user-provided templates listed in XML configuration, with project-name substitution and bundled templates as the default.
+- fixed preservation of the generated Makefile filename after renaming the bundled Makefile template.
 
 
